@@ -1,0 +1,31 @@
+fixture: fixtures/ruby/rails_security/
+counts: {techs: 1, endpoints: 8}
+endpoints:
+  - url: "/posts"
+    method: "GET"
+  - url: "/posts"
+    method: "POST"
+    params:
+      - {name: "title", type: "json"}
+      - {name: "body", type: "json"}
+  - url: "/users"
+    method: "GET"
+  - url: "/users"
+    method: "POST"
+    params:
+      - {name: "user", type: "json"}
+  - url: "/users/:id"
+    method: "PATCH"
+    params:
+      - {name: "id", type: "path"}
+  - url: "/users/:id"
+    method: "PUT"
+    params:
+      - {name: "id", type: "path"}
+  - url: "/webhooks"
+    method: "POST"
+    params:
+      - {name: "secret", type: "json"}
+      - {name: "orderId", type: "json"}
+  - url: "/webhooks"
+    method: "GET"
